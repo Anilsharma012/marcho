@@ -18,7 +18,7 @@ type Props = {
 };
 
 export default function Watermark({
-  text = "ashishproperties.in",
+  text = "Marco Fashions",
   small = false,
   className = "",
   // ✅ default = tiled so bina kuch pass kiye 3 marks hi aayenge
