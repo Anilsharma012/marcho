@@ -222,7 +222,7 @@ export default function ImageModal({
                   letterSpacing: "1px",
                 }}
               >
-                ashishproperties.in
+                Marco Fashions
               </div>
             </div>
           </div>
