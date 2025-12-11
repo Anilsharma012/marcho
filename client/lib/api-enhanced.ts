@@ -323,21 +323,21 @@ const getFallbackData = (endpoint: string) => {
     return {
       success: true,
       data: {
-        companyName: "Ashish Properties",
+        companyName: "Marco Fashions",
         companyDescription:
-          "Your trusted property partner in Rohtak. Find your dream home with verified listings and expert guidance.",
-        companyLogo: "AP",
+          "Your premier destination for stylish, quality clothing for the entire family. Premium fashion collection with exclusive designs.",
+        companyLogo: "MF",
         socialLinks: {},
         contactInfo: {
           phone: "+91 9876543210",
-          email: "info@aashishproperty.com",
+          email: "support@marcofashions.com",
           address: "Rohtak, Haryana, India",
         },
         showLocations: true,
         locations: [
-          "Model Town",
-          "Sector 14",
-          "Civil Lines",
+          "Men's Fashion",
+          "Women's Fashion",
+          "Kids' Fashion",
           "Old City",
           "Industrial Area",
           "Bohar",
