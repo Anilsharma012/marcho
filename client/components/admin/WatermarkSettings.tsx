@@ -185,7 +185,7 @@ export default function WatermarkSettings() {
             <Input
               value={config.text}
               onChange={(e) => setConfig({ ...config, text: e.target.value })}
-              placeholder="ashishproperties.in"
+              placeholder="Marco Fashions"
             />
           </div>
 
