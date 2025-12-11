@@ -4,8 +4,8 @@ import { ChevronLeft, Star, ShoppingCart, Heart } from "lucide-react";
 import {
   getProductsByCategory,
   formatPrice,
-  type LocalProduct,
-} from "../data/localProducts";
+  type FashionProduct,
+} from "../data/fashionCategories";
 import OLXStyleHeader from "../components/OLXStyleHeader";
 import StaticFooter from "../components/StaticFooter";
 import BottomNavigation from "../components/BottomNavigation";
