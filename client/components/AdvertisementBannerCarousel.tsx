@@ -100,25 +100,24 @@ const AdvertisementBannerCarousel: React.FC<
   const defaultSlides = useMemo<BannerAd[]>(() => {
     const bannerData = [
       {
-        title: "ADVERTISE\nYOUR\nResidential Project\nHERE",
-        description: "Prime Properties • Verified Listings • Best Deals",
-        type: "residential",
+        title: "MARCO FASHIONS\nMEN'S COLLECTION\nUP TO 50% OFF",
+        description: "Premium Styles • Quality Fabrics • Best Deals",
+        type: "mens",
       },
       {
-        title: "ADVERTISE\nYOUR\nCommercial Project\nHERE",
-        description: "Commercial Spaces • Offices • Retail Shops",
-        type: "commercial",
+        title: "MARCO FASHIONS\nWOMEN'S COLLECTION\nEXCLUSIVE DESIGNS",
+        description: "Trendy Fashion • Elegant Styles • New Arrivals",
+        type: "womens",
       },
       {
-        title: "ADVERTISE\nYOUR\nInvestment Project\nHERE",
-        description:
-          "Investment Opportunities • Guaranteed Returns • Land Deals",
-        type: "investment",
+        title: "MARCO FASHIONS\nKIDS' COLLECTION\nFUN & COMFORTABLE",
+        description: "Colorful Designs • Soft Fabrics • Play Wear",
+        type: "kids",
       },
       {
-        title: "ADVERTISE\nDeen Dayal Jan Awas\nYojana Project\nHERE",
-        description: "Affordable Housing • Government Schemes • Low EMI",
-        type: "ddjaay",
+        title: "MARCO FASHIONS\nFLASH SALE\nDON'T MISS OUT",
+        description: "Limited Time Offers • Free Shipping • Easy Returns",
+        type: "sale",
       },
     ];
 
