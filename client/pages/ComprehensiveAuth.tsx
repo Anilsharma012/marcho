@@ -165,7 +165,7 @@ const ComprehensiveAuth = () => {
         const { token, user } = data.data;
 
         if (!isLogin) {
-          setSuccess("Registration successful! Welcome to Ashish Property.");
+          setSuccess("Registration successful! Welcome to Marco Fashion.");
           setTimeout(() => {
             login(token, user);
             redirectToCorrectDashboard(user.userType);
