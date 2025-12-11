@@ -21,7 +21,7 @@ export default function WatermarkSettings() {
     enabled: true,
     position: "bottom-right",
     opacity: 0.8,
-    text: "ashishproperties.in",
+    text: "Marco Fashions",
   });
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
