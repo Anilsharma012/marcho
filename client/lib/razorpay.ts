@@ -80,8 +80,8 @@ export async function startRazorpayPayment(opts: StartRazorpayOpts): Promise<{ o
     key: keyId,
     amount, // in paise
     currency: currency || "INR",
-    name: "Ashish Properties",
-    description: "Package purchase",
+    name: "Marco Fashions",
+    description: "Fashion Purchase",
     order_id: razorpayOrderId,
     prefill: {
       name: prefill?.name || "Customer",
