@@ -82,17 +82,8 @@ export default function Index() {
           <AdSlot format="horizontal" slotKey="below_categories" />
         </div>
 
-        {/* Featured Property Ads Slider (moved below categories) */}
-        <PropertyAdsSlider />
-
-        {/* Mid-size banner below categories */}
-        <div className="px-4 mb-6 bg-white py-6">
-          <HomepageBanner position="homepage_middle" />
-        </div>
-
-        <div className="bg-white">
-          <OLXStyleListings />
-        </div>
+        {/* Trending Fashion Collections */}
+        <FashionProductsListing />
 
         <div className="bg-gray-50 py-8">
           <PackagesShowcase />
