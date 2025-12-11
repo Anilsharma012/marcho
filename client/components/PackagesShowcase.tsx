@@ -306,7 +306,7 @@ export default function PackagesShowcase() {
         {/* Bottom CTA */}
         <div className="text-center mt-12">
           <h3 className="text-2xl font-bold text-gray-900 mb-4">
-            Ready to Sell Your Property Faster?
+            Ready to Sell Your Mark Profession Faster?
           </h3>
           <p className="text-gray-600 mb-6">
             Join thousands of successful sellers in Rohtak who trust our
@@ -329,7 +329,3 @@ export default function PackagesShowcase() {
     </section>
   );
 }
-
-
-
-
