@@ -98,7 +98,7 @@ export default function ImageModal({
         ctx.save();
         ctx.translate(canvas.width / 2, canvas.height / 2);
         ctx.rotate(-Math.PI / 4);
-        ctx.fillText("ashishproperties.in", 0, 0);
+        ctx.fillText("Marco Fashions", 0, 0);
         ctx.restore();
 
         // Download the canvas as image
