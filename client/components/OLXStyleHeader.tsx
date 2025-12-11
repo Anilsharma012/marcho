@@ -358,22 +358,22 @@ export default function OLXStyleHeader() {
                     Home
                   </a>
                   <a
-                    href="/categories"
+                    href="/men"
                     className="block px-4 py-3 hover:bg-gray-100 rounded-lg text-gray-700"
                   >
-                    Categories
+                    Men
                   </a>
                   <a
-                    href="/packages"
-                    className="block px-4 py-3 hover:bg-red-50 rounded-lg text-[#C70000] font-semibold flex items-center gap-2"
-                  >
-                    <PackageIcon className="h-4 w-4" /> Buy Packages
-                  </a>
-                  <a
-                    href="/post-property"
+                    href="/women"
                     className="block px-4 py-3 hover:bg-gray-100 rounded-lg text-gray-700"
                   >
-                    Sell
+                    Women
+                  </a>
+                  <a
+                    href="/kids"
+                    className="block px-4 py-3 hover:bg-gray-100 rounded-lg text-gray-700"
+                  >
+                    Kids
                   </a>
                   <a
                     href="/my-account"
