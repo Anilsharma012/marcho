@@ -28,7 +28,8 @@ export const fashionCategories: FashionCategory[] = [
     slug: "men",
     emoji: "👨",
     description: "Premium men's fashion collection",
-    image: "https://images.unsplash.com/photo-1617127365659-c0bbe3b994cb?w=500&h=300&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1617127365659-c0bbe3b994cb?w=500&h=300&fit=crop",
   },
   {
     id: "women",
@@ -36,7 +37,8 @@ export const fashionCategories: FashionCategory[] = [
     slug: "women",
     emoji: "👩",
     description: "Elegant women's fashion collection",
-    image: "https://images.unsplash.com/photo-1595777707802-41f74ecdeaff?w=500&h=300&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1595777707802-41f74ecdeaff?w=500&h=300&fit=crop",
   },
   {
     id: "kids",
@@ -44,7 +46,8 @@ export const fashionCategories: FashionCategory[] = [
     slug: "kids",
     emoji: "👶",
     description: "Cute and comfortable kids' fashion",
-    image: "https://images.unsplash.com/photo-1503836779353-7e2dcdb7d092?w=500&h=300&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1503836779353-7e2dcdb7d092?w=500&h=300&fit=crop",
   },
 ];
 

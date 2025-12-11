@@ -238,7 +238,10 @@ export default function AdvertisementForm({
             <label className="block text-sm font-medium text-gray-700 mb-1">
               Project Type
             </label>
-            <Select value={formData.projectType} onValueChange={(value) => handleInputChange("projectType", value)}>
+            <Select
+              value={formData.projectType}
+              onValueChange={(value) => handleInputChange("projectType", value)}
+            >
               <SelectTrigger>
                 <SelectValue placeholder="Select project type" />
               </SelectTrigger>

@@ -3,7 +3,8 @@
  */
 
 // Marco Fashion Logo - Using the uploaded logo
-export const MARCO_LOGO_URL = "https://cdn.builder.io/api/v1/image/assets%2F4c35430c62e44007aee45b4f06940908%2F9be928cdf94c476cbca90740bfbac676?format=webp&width=800";
+export const MARCO_LOGO_URL =
+  "https://cdn.builder.io/api/v1/image/assets%2F4c35430c62e44007aee45b4f06940908%2F9be928cdf94c476cbca90740bfbac676?format=webp&width=800";
 export const ASHISH_LOGO_URL = MARCO_LOGO_URL; // Backward compatibility
 
 // Logo for footer/dark backgrounds
