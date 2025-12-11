@@ -283,7 +283,7 @@ export default function Advertise() {
                     onClick={() => (window.location.href = "/post-property")}
                     className="bg-[#C70000] hover:bg-[#A60000] text-white px-12 py-4 text-lg"
                   >
-                    Post Your Property Now
+                    Post Your Mark Profession Now
                     <ChevronRight className="h-5 w-5 ml-2" />
                   </Button>
                 </div>
