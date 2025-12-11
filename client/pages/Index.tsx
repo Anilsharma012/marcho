@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import OLXStyleHeader from "../components/OLXStyleHeader";
 import OLXStyleCategories from "../components/OLXStyleCategories";
 import TopBanner from "../components/TopBanner";
-import OLXStyleListings from "../components/OLXStyleListings";
+import FashionProductsListing from "../components/FashionProductsListing";
 import PackagesShowcase from "../components/PackagesShowcase";
 import PWAInstallPrompt from "../components/PWAInstallPrompt";
 import PWAInstallButton from "../components/PWAInstallButton";
