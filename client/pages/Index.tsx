@@ -59,6 +59,9 @@ export default function Index() {
     <div className="min-h-screen bg-white">
       <OLXStyleHeader />
       <main className="pb-16 bg-gradient-to-b from-gray-50 to-white">
+        {/* Fashion Banner Carousel */}
+        <FashionBannerCarousel />
+
         {/* Big banner above hero */}
         {/* <TopBanner /> */}
 
