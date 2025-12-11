@@ -77,24 +77,24 @@ export default function DynamicFooter() {
   const [footerPages, setFooterPages] = useState<FooterPage[]>([]);
   const [footerLinks, setFooterLinks] = useState<FooterLink[]>([]);
   const [footerSettings, setFooterSettings] = useState<FooterSettings>({
-    companyName: "Ashish Properties",
+    companyName: "Marco Fashions",
     companyDescription:
-      "Your trusted property partner in Rohtak. Find your dream home with verified listings and expert guidance.",
-    companyLogo: "AP",
+      "Your premier destination for stylish, quality clothing for the entire family. Premium fashion collection with exclusive designs.",
+    companyLogo: "MF",
     socialLinks: {},
     contactInfo: {
-      phone: "9896095599",
-      email: "sales@ashishproperties.in",
+      phone: "+91-9876543210",
+      email: "support@marcofashions.com",
       address: "Rohtak, Haryana, India",
     },
     showLocations: true,
     locations: [
-      "Model Town",
-      "Sector 14",
-      "Civil Lines",
-      "Old City",
-      "Industrial Area",
-      "Bohar",
+      "Men's Fashion",
+      "Women's Fashion",
+      "Kids' Fashion",
+      "New Arrivals",
+      "Sale Items",
+      "Best Sellers",
     ],
     customSections: {},
   });

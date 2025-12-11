@@ -50,7 +50,9 @@ async function ensureRazorpayLoaded() {
  * Server returns: { razorpayOrderId, amount (paise), currency, keyId, transactionId }
  * Then open checkout and on success, POST /api/payments/razorpay/verify
  */
-export async function startRazorpayPayment(opts: StartRazorpayOpts): Promise<{ ok: boolean; error?: string }> {
+export async function startRazorpayPayment(
+  opts: StartRazorpayOpts,
+): Promise<{ ok: boolean; error?: string }> {
   const { packageId, propertyId, prefill } = opts;
 
   await ensureRazorpayLoaded();
@@ -73,15 +75,16 @@ export async function startRazorpayPayment(opts: StartRazorpayOpts): Promise<{ o
     return { ok: false, error: msg };
   }
 
-  const { razorpayOrderId, amount, currency, keyId, transactionId } = payload.data;
+  const { razorpayOrderId, amount, currency, keyId, transactionId } =
+    payload.data;
 
   // 2) open Razorpay checkout
   const rzpOptions = {
     key: keyId,
     amount, // in paise
     currency: currency || "INR",
-    name: "Ashish Properties",
-    description: "Package purchase",
+    name: "Marco Fashions",
+    description: "Fashion Purchase",
     order_id: razorpayOrderId,
     prefill: {
       name: prefill?.name || "Customer",

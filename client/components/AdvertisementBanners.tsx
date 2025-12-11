@@ -238,7 +238,10 @@ export default function AdvertisementForm({
             <label className="block text-sm font-medium text-gray-700 mb-1">
               Project Type
             </label>
-            <Select value={formData.projectType} onValueChange={(value) => handleInputChange("projectType", value)}>
+            <Select
+              value={formData.projectType}
+              onValueChange={(value) => handleInputChange("projectType", value)}
+            >
               <SelectTrigger>
                 <SelectValue placeholder="Select project type" />
               </SelectTrigger>
@@ -286,10 +289,10 @@ export default function AdvertisementForm({
             <p className="text-sm text-gray-700 mt-2">
               📧 Email:{" "}
               <a
-                href="mailto:sales@ashishproperties.in"
+                href="mailto:support@marcofashions.com"
                 className="text-red-600 font-medium hover:underline"
               >
-                sales@ashishproperties.in
+                support@marcofashions.com
               </a>
             </p>
             <p className="text-sm text-gray-700">

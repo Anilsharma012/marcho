@@ -137,7 +137,7 @@ export default function PWAInstallButton() {
                 </div>
                 <div className="flex-1">
                   <h3 className="text-sm md:text-base font-bold">
-                    Get the Ashish Properties App
+                    Get the Marco Fashions App
                   </h3>
                   <p className="text-xs text-red-100">
                     {isAndroid
@@ -191,7 +191,7 @@ export default function PWAInstallButton() {
                     (Settings → Install unknown apps → Allow).
                   </li>
                   <li>
-                    After installation, open the Ashish Properties app from your
+                    After installation, open the Marco Fashions app from your
                     launcher.
                   </li>
                 </ol>

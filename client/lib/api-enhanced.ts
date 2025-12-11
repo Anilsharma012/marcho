@@ -64,9 +64,15 @@ export const createApiUrl = (endpoint: string): string => {
     // If baseUrl points to localhost but the app is being served from a different host
     // (e.g. remote preview), prefer using a relative URL so the proxy can route requests.
     const isLocalHostBase = /localhost|127\.0\.0\.1/.test(API_CONFIG.baseUrl);
-    const servedFromLocalHost = typeof window !== 'undefined' && /localhost|127\.0\.0\.1/.test(window.location.hostname);
+    const servedFromLocalHost =
+      typeof window !== "undefined" &&
+      /localhost|127\.0\.0\.1/.test(window.location.hostname);
 
-    if (isLocalHostBase && typeof window !== 'undefined' && !servedFromLocalHost) {
+    if (
+      isLocalHostBase &&
+      typeof window !== "undefined" &&
+      !servedFromLocalHost
+    ) {
       const relativeUrlFallback = `/api/${cleanEndpoint.replace("api/", "")}`;
       console.log(
         `🔗 API URL adjusted to relative (${relativeUrlFallback}) because baseUrl is localhost and app is not served from localhost. (base: ${API_CONFIG.baseUrl})`,
@@ -323,21 +329,21 @@ const getFallbackData = (endpoint: string) => {
     return {
       success: true,
       data: {
-        companyName: "Ashish Properties",
+        companyName: "Marco Fashions",
         companyDescription:
-          "Your trusted property partner in Rohtak. Find your dream home with verified listings and expert guidance.",
-        companyLogo: "AP",
+          "Your premier destination for stylish, quality clothing for the entire family. Premium fashion collection with exclusive designs.",
+        companyLogo: "MF",
         socialLinks: {},
         contactInfo: {
           phone: "+91 9876543210",
-          email: "info@aashishproperty.com",
+          email: "support@marcofashions.com",
           address: "Rohtak, Haryana, India",
         },
         showLocations: true,
         locations: [
-          "Model Town",
-          "Sector 14",
-          "Civil Lines",
+          "Men's Fashion",
+          "Women's Fashion",
+          "Kids' Fashion",
           "Old City",
           "Industrial Area",
           "Bohar",

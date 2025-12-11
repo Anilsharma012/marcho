@@ -30,7 +30,7 @@ export default function ImageViewerWithZoom({
   watermarkEnabled = true,
   watermarkPosition = "bottom-right",
   watermarkOpacity = 0.6,
-  watermarkText = "ashishproperties.in",
+  watermarkText = "Marco Fashions",
   allowDownload = true,
 }: ImageViewerWithZoomProps) {
   const [zoomLevel, setZoomLevel] = useState(1);

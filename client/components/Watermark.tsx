@@ -18,7 +18,7 @@ type Props = {
 };
 
 export default function Watermark({
-  text = "ashishproperties.in",
+  text = "Marco Fashions",
   small = false,
   className = "",
   // ✅ default = tiled so bina kuch pass kiye 3 marks hi aayenge
@@ -43,7 +43,7 @@ export default function Watermark({
       })(rootRef.current?.parentElement || null) || document.body;
 
     const killers = scope.querySelectorAll<HTMLElement>(
-      '[style*="data:image/svg+xml"], [style*="background-image"][style*="data:image/svg+xml"]'
+      '[style*="data:image/svg+xml"], [style*="background-image"][style*="data:image/svg+xml"]',
     );
     killers.forEach((el) => {
       el.style.backgroundImage = "none";
@@ -59,7 +59,7 @@ export default function Watermark({
         ref={rootRef}
         className={clsx(
           "pointer-events-none select-none absolute bottom-2 right-2 z-10",
-          className
+          className,
         )}
         aria-hidden
         data-wm="badge"
@@ -67,7 +67,7 @@ export default function Watermark({
         <span
           className={clsx(
             "inline-block rounded-md bg-black/80 text-white font-semibold shadow",
-            small ? "text-[11px] px-3 py-1.5" : "text-sm px-3 py-1.5"
+            small ? "text-[11px] px-3 py-1.5" : "text-sm px-3 py-1.5",
           )}
           style={{ opacity: opacity ?? 0.85, whiteSpace: "nowrap" }}
         >
@@ -78,12 +78,15 @@ export default function Watermark({
   }
 
   // ---- tiled (exactly N marks; default 3, cap 6) ----
-  const N = Math.max(1, Math.min(Number.isFinite(count) ? (count as number) : 3, 6));
+  const N = Math.max(
+    1,
+    Math.min(Number.isFinite(count) ? (count as number) : 3, 6),
+  );
   const anchors: Array<React.CSSProperties> = [
-    { top: "12%", left: "8%" },    // 1
-    { top: "45%", left: "35%" },   // 2 (center-ish)
-    { bottom: "12%", right: "8%" },// 3
-    { top: "18%", right: "12%" },  // extras if count > 3
+    { top: "12%", left: "8%" }, // 1
+    { top: "45%", left: "35%" }, // 2 (center-ish)
+    { bottom: "12%", right: "8%" }, // 3
+    { top: "18%", right: "12%" }, // extras if count > 3
     { bottom: "18%", left: "12%" },
     { top: "60%", right: "40%" },
   ];
@@ -91,7 +94,10 @@ export default function Watermark({
   return (
     <div
       ref={rootRef}
-      className={clsx("absolute inset-0 pointer-events-none select-none z-10", className)}
+      className={clsx(
+        "absolute inset-0 pointer-events-none select-none z-10",
+        className,
+      )}
       aria-hidden
       data-wm={`tiled-${N}`}
     >

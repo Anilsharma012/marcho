@@ -4,8 +4,8 @@ import { ChevronLeft, Star, ShoppingCart, Heart } from "lucide-react";
 import {
   getProductsByCategory,
   formatPrice,
-  type LocalProduct,
-} from "../data/localProducts";
+  type FashionProduct,
+} from "../data/fashionCategories";
 import OLXStyleHeader from "../components/OLXStyleHeader";
 import StaticFooter from "../components/StaticFooter";
 import BottomNavigation from "../components/BottomNavigation";
@@ -44,12 +44,6 @@ export default function FashionCategory() {
     Kids: "👶",
   }[categoryName];
 
-  const categoryIcon = {
-    Men: "👨",
-    Women: "👩",
-    Kids: "👶",
-  }[categoryName];
-
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       <OLXStyleHeader />
@@ -71,7 +65,8 @@ export default function FashionCategory() {
               </h1>
             </div>
             <p className="text-white/90 text-lg">
-              Discover the latest {categoryName.toLowerCase()} fashion collection
+              Discover the latest {categoryName.toLowerCase()} fashion
+              collection
             </p>
           </div>
         </div>
@@ -140,7 +135,10 @@ export default function FashionCategory() {
                       {product.rating && (
                         <div className="flex items-center gap-2 mb-3">
                           <div className="flex items-center gap-1">
-                            <Star size={14} className="fill-yellow-400 text-yellow-400" />
+                            <Star
+                              size={14}
+                              className="fill-yellow-400 text-yellow-400"
+                            />
                             <span className="text-xs font-semibold text-gray-900">
                               {product.rating}
                             </span>

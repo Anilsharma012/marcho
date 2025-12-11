@@ -1,10 +1,22 @@
 import React, { useState, useEffect } from "react";
 import { Upload, Save, Image as ImageIcon, Eye, Download } from "lucide-react";
 import { Button } from "../ui/button";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "../ui/card";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from "../ui/card";
 import { Label } from "../ui/label";
 import { Switch } from "../ui/switch";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "../ui/select";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "../ui/select";
 import { Input } from "../ui/input";
 import { Slider } from "../ui/slider";
 
@@ -21,7 +33,7 @@ export default function WatermarkSettings() {
     enabled: true,
     position: "bottom-right",
     opacity: 0.8,
-    text: "ashishproperties.in",
+    text: "Marco Fashions",
   });
   const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
@@ -35,10 +47,11 @@ export default function WatermarkSettings() {
   const fetchWatermarkSettings = async () => {
     try {
       setLoading(true);
-      const token = localStorage.getItem("token") || localStorage.getItem("adminToken");
+      const token =
+        localStorage.getItem("token") || localStorage.getItem("adminToken");
       const response = await fetch("/api/admin/watermark-settings", {
         headers: {
-          "Authorization": `Bearer ${token}`,
+          Authorization: `Bearer ${token}`,
           "Content-Type": "application/json",
         },
       });
@@ -73,21 +86,22 @@ export default function WatermarkSettings() {
   const handleSave = async () => {
     try {
       setSaving(true);
-      const token = localStorage.getItem("token") || localStorage.getItem("adminToken");
-      
+      const token =
+        localStorage.getItem("token") || localStorage.getItem("adminToken");
+
       // Upload logo if changed
       if (logoFile) {
         const formData = new FormData();
         formData.append("logo", logoFile);
-        
+
         const uploadResponse = await fetch("/api/admin/watermark-logo", {
           method: "POST",
           headers: {
-            "Authorization": `Bearer ${token}`,
+            Authorization: `Bearer ${token}`,
           },
           body: formData,
         });
-        
+
         if (uploadResponse.ok) {
           const uploadData = await uploadResponse.json();
           config.logoUrl = uploadData.data.url;
@@ -98,7 +112,7 @@ export default function WatermarkSettings() {
       const response = await fetch("/api/admin/watermark-settings", {
         method: "POST",
         headers: {
-          "Authorization": `Bearer ${token}`,
+          Authorization: `Bearer ${token}`,
           "Content-Type": "application/json",
         },
         body: JSON.stringify(config),
@@ -157,7 +171,9 @@ export default function WatermarkSettings() {
                 <SelectValue />
               </SelectTrigger>
               <SelectContent>
-                <SelectItem value="bottom-right">Bottom Right (Badge)</SelectItem>
+                <SelectItem value="bottom-right">
+                  Bottom Right (Badge)
+                </SelectItem>
                 <SelectItem value="center">Center (Translucent)</SelectItem>
                 <SelectItem value="pattern">Pattern (Repeated)</SelectItem>
               </SelectContent>
@@ -166,7 +182,9 @@ export default function WatermarkSettings() {
 
           {/* Watermark Opacity */}
           <div className="space-y-2">
-            <Label>Watermark Opacity: {Math.round(config.opacity * 100)}%</Label>
+            <Label>
+              Watermark Opacity: {Math.round(config.opacity * 100)}%
+            </Label>
             <Slider
               value={[config.opacity * 100]}
               onValueChange={(values) =>
@@ -185,7 +203,7 @@ export default function WatermarkSettings() {
             <Input
               value={config.text}
               onChange={(e) => setConfig({ ...config, text: e.target.value })}
-              placeholder="ashishproperties.in"
+              placeholder="Marco Fashions"
             />
           </div>
 
@@ -224,13 +242,17 @@ export default function WatermarkSettings() {
           {/* Preview */}
           <div className="space-y-2">
             <Label>Preview</Label>
-            <div className="relative bg-gray-100 rounded-lg overflow-hidden" style={{ height: "300px" }}>
+            <div
+              className="relative bg-gray-100 rounded-lg overflow-hidden"
+              style={{ height: "300px" }}
+            >
               <img
                 src="/placeholder-property.jpg"
                 alt="Preview"
                 className="w-full h-full object-cover"
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = "https://via.placeholder.com/800x600/e5e7eb/6b7280?text=Property+Image+Preview";
+                  (e.target as HTMLImageElement).src =
+                    "https://via.placeholder.com/800x600/e5e7eb/6b7280?text=Property+Image+Preview";
                 }}
               />
               {config.enabled && (
