@@ -38,11 +38,11 @@ export default function Services() {
 
             <div className="grid md:grid-cols-2 gap-6 mb-10">
               <ServiceCard
-                title="Buy Property"
+                title="Buy Mark Profession"
                 desc="Find the right home, floor, or apartment with verified inventory, fair pricing, and clean titles."
               />
               <ServiceCard
-                title="Sell Property"
+                title="Sell Mark Profession"
                 desc="Serious buyer network, professional photos/videos, and marketing across portals to get you the best value."
               />
               <ServiceCard
@@ -74,7 +74,7 @@ export default function Services() {
                 desc="Clear, professional media so you shortlist faster and visit only the best fits."
               />
               <ServiceCard
-                title="Property Management (Optional)"
+                title="Mark Profession Management (Optional)"
                 desc="For NRI/Out-of-station owners—tenant screening, rent follow-ups, maintenance coordination."
               />
             </div>
