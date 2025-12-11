@@ -199,7 +199,7 @@ export default function PackagesShowcase() {
               {/* Package Header */}
               <div
                 className={`bg-gradient-to-r ${getPackageColor(
-                  pkg.type
+                  pkg.type,
                 )} p-6 text-center`}
               >
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white mb-4 shadow-lg">
@@ -208,8 +208,8 @@ export default function PackagesShowcase() {
                       pkg.type === "basic"
                         ? "text-gray-600"
                         : pkg.type === "featured"
-                        ? "text-orange-600"
-                        : "text-purple-600"
+                          ? "text-orange-600"
+                          : "text-purple-600"
                     }`}
                   >
                     {getPackageIcon(pkg.type)}
@@ -256,8 +256,8 @@ export default function PackagesShowcase() {
                     pkg.type === "basic"
                       ? "bg-gray-600 hover:bg-gray-700"
                       : pkg.type === "featured"
-                      ? "bg-orange-600 hover:bg-orange-700"
-                      : "bg-purple-600 hover:bg-purple-700"
+                        ? "bg-orange-600 hover:bg-orange-700"
+                        : "bg-purple-600 hover:bg-purple-700"
                   } text-white`}
                 >
                   {pkg.price === 0

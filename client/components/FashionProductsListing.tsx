@@ -36,7 +36,10 @@ export default function FashionProductsListing() {
     return `${days}d ago`;
   };
 
-  const products = useMemo(() => allProducts.sort(() => 0.5 - Math.random()).slice(0, 12), []);
+  const products = useMemo(
+    () => allProducts.sort(() => 0.5 - Math.random()).slice(0, 12),
+    [],
+  );
 
   return (
     <section className="bg-white py-8">
@@ -75,9 +78,7 @@ export default function FashionProductsListing() {
                     <Heart
                       size={18}
                       className={
-                        isFav
-                          ? "fill-pink-500 text-pink-500"
-                          : "text-gray-400"
+                        isFav ? "fill-pink-500 text-pink-500" : "text-gray-400"
                       }
                     />
                   </button>
@@ -85,7 +86,10 @@ export default function FashionProductsListing() {
                   {/* Rating Badge */}
                   {product.rating && (
                     <div className="absolute top-3 left-3 bg-white/90 rounded-lg px-2 py-1 flex items-center gap-1">
-                      <Star size={14} className="fill-yellow-400 text-yellow-400" />
+                      <Star
+                        size={14}
+                        className="fill-yellow-400 text-yellow-400"
+                      />
                       <span className="text-xs font-semibold text-gray-900">
                         {product.rating}
                       </span>

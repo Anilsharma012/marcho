@@ -22,12 +22,42 @@ const ENABLE_CATEGORY_BAR = false;
  * You can edit items later if you want to show the bar again.
  */
 const categoryButtons: CategoryButton[] = [
-  { name: "Buy Mark Profession",    path: "/buy",            icon: Home,     description: "Find your dream home" },
-  { name: "For Sale",        path: "/sale",           icon: Store,    description: "Sell your mark profession" },
-  { name: "Rent Mark Profession",   path: "/rent",           icon: Building, description: "Rent homes & offices" },
-  { name: "Lease Mark Profession",  path: "/lease",          icon: Calendar, description: "Long-term leasing" },
-  { name: "PG & Hostels",    path: "/pg",             icon: Bed,      description: "Paying guest accommodations" },
-  { name: "Other Services",  path: "/other-services", icon: Settings, description: "Mark profession related services" },
+  {
+    name: "Buy Mark Profession",
+    path: "/buy",
+    icon: Home,
+    description: "Find your dream home",
+  },
+  {
+    name: "For Sale",
+    path: "/sale",
+    icon: Store,
+    description: "Sell your mark profession",
+  },
+  {
+    name: "Rent Mark Profession",
+    path: "/rent",
+    icon: Building,
+    description: "Rent homes & offices",
+  },
+  {
+    name: "Lease Mark Profession",
+    path: "/lease",
+    icon: Calendar,
+    description: "Long-term leasing",
+  },
+  {
+    name: "PG & Hostels",
+    path: "/pg",
+    icon: Bed,
+    description: "Paying guest accommodations",
+  },
+  {
+    name: "Other Services",
+    path: "/other-services",
+    icon: Settings,
+    description: "Mark profession related services",
+  },
 ];
 
 export default function CategoryBar() {
