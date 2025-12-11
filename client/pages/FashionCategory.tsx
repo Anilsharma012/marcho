@@ -44,12 +44,6 @@ export default function FashionCategory() {
     Kids: "👶",
   }[categoryName];
 
-  const categoryIcon = {
-    Men: "👨",
-    Women: "👩",
-    Kids: "👶",
-  }[categoryName];
-
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">
       <OLXStyleHeader />

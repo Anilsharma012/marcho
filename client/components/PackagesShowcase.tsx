@@ -199,7 +199,7 @@ export default function PackagesShowcase() {
               {/* Package Header */}
               <div
                 className={`bg-gradient-to-r ${getPackageColor(
-                  pkg.type
+                  pkg.type,
                 )} p-6 text-center`}
               >
                 <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-white mb-4 shadow-lg">
@@ -208,8 +208,8 @@ export default function PackagesShowcase() {
                       pkg.type === "basic"
                         ? "text-gray-600"
                         : pkg.type === "featured"
-                        ? "text-orange-600"
-                        : "text-purple-600"
+                          ? "text-orange-600"
+                          : "text-purple-600"
                     }`}
                   >
                     {getPackageIcon(pkg.type)}
@@ -256,8 +256,8 @@ export default function PackagesShowcase() {
                     pkg.type === "basic"
                       ? "bg-gray-600 hover:bg-gray-700"
                       : pkg.type === "featured"
-                      ? "bg-orange-600 hover:bg-orange-700"
-                      : "bg-purple-600 hover:bg-purple-700"
+                        ? "bg-orange-600 hover:bg-orange-700"
+                        : "bg-purple-600 hover:bg-purple-700"
                   } text-white`}
                 >
                   {pkg.price === 0
@@ -306,7 +306,7 @@ export default function PackagesShowcase() {
         {/* Bottom CTA */}
         <div className="text-center mt-12">
           <h3 className="text-2xl font-bold text-gray-900 mb-4">
-            Ready to Sell Your Property Faster?
+            Ready to Sell Your Mark Profession Faster?
           </h3>
           <p className="text-gray-600 mb-6">
             Join thousands of successful sellers in Rohtak who trust our
@@ -321,7 +321,7 @@ export default function PackagesShowcase() {
             }}
             className="bg-[#C70000] hover:bg-[#A60000] text-white px-8 py-3 text-lg"
           >
-            Post Your Property Now
+            Post Your Mark Profession Now
             <ChevronRight className="h-5 w-5 ml-2" />
           </Button>
         </div>
@@ -329,7 +329,3 @@ export default function PackagesShowcase() {
     </section>
   );
 }
-
-
-
-

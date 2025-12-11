@@ -2747,31 +2747,6 @@ export function createServer() {
     exportOtherServices,
   );
 
-  // Banner routes
-  app.get("/api/banners", getActiveBanners); // Public endpoint for active banners
-  app.get("/api/admin/banners", authenticateToken, requireAdmin, getAllBanners);
-  app.post("/api/admin/banners", authenticateToken, requireAdmin, createBanner);
-  app.put(
-    "/api/admin/banners/:id",
-    authenticateToken,
-    requireAdmin,
-    updateBanner,
-  );
-  app.delete(
-    "/api/admin/banners/:id",
-    authenticateToken,
-    requireAdmin,
-    deleteBanner,
-  );
-  app.post(
-    "/api/admin/banners/upload",
-    authenticateToken,
-    requireAdmin,
-    uploadBannerImage,
-    handleImageUpload,
-  );
-  app.post("/api/banners/init", initializeBanners); // Public initialization
-
   // New Projects routes
   // Public routes
   app.get("/api/new-projects", getPublicNewProjects); // Public endpoint for active projects

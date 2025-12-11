@@ -273,7 +273,7 @@ export default function Advertise() {
                 {/* Call to Action */}
                 <div className="text-center mt-16">
                   <h3 className="text-3xl font-bold text-gray-900 mb-4">
-                    Ready to Sell Your Property Faster?
+                    Ready to Sell Your Mark Profession Faster?
                   </h3>
                   <p className="text-lg text-gray-600 mb-8">
                     Join thousands of successful sellers in Rohtak who trust our
@@ -283,7 +283,7 @@ export default function Advertise() {
                     onClick={() => (window.location.href = "/post-property")}
                     className="bg-[#C70000] hover:bg-[#A60000] text-white px-12 py-4 text-lg"
                   >
-                    Post Your Property Now
+                    Post Your Mark Profession Now
                     <ChevronRight className="h-5 w-5 ml-2" />
                   </Button>
                 </div>
