@@ -191,7 +191,7 @@ export default function PWAInstallButton() {
                     (Settings → Install unknown apps → Allow).
                   </li>
                   <li>
-                    After installation, open the Ashish Properties app from your
+                    After installation, open the Marco Fashions app from your
                     launcher.
                   </li>
                 </ol>
